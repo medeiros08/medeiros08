@@ -47,7 +47,7 @@ function svg(t) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Arthur Medeiros: jogos e IA para a escola">
   <rect width="${W}" height="${H}" rx="18" fill="${t.fundo}"/>
   <g font-family="${mono}" font-size="15" letter-spacing="2.4" fill="${t.suave}">
-    <text x="64" y="84">CIÊNCIA DA COMPUTAÇÃO · UNIPAMPA · ALEGRETE/RS</text>
+    <text x="64" y="84">ENGENHARIA DE SOFTWARE · UNIPAMPA · ALEGRETE/RS</text>
   </g>
   <text x="60" y="176" font-family="${fonte}" font-size="92" font-weight="800" letter-spacing="-3.5" fill="${t.texto}">Arthur Medeiros</text>
   <text x="64" y="230" font-family="${fonte}" font-size="27" fill="${t.texto}">IA que se explica, na pesquisa e na escola:</text>

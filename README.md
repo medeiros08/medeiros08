@@ -17,7 +17,7 @@
 
 <br/>
 
-Estudo Ciência da Computação na UNIPAMPA, em Alegrete, e a maior parte do meu tempo vai para o **GamificaPampa**: faço os jogos que as crianças abrem pelo celular na sala de aula e as ferramentas que ajudam professores de escolas públicas a criar materiais com IA.
+Estudo Engenharia de Software na UNIPAMPA, em Alegrete, e a maior parte do meu tempo vai para o **GamificaPampa**: faço os jogos que as crianças abrem pelo celular na sala de aula e as ferramentas que ajudam professores de escolas públicas a criar materiais com IA.
 
 Também sou bolsista de pesquisa no **XAIID**, projeto da UNIPAMPA coordenado pelo professor Silvio E. Quincozes: uso aprendizado de máquina para detectar ataques em sistemas ciber-físicos e IA explicável para entender por que o modelo decidiu cada coisa. Faço parte do **AI Horizon Labs**, o laboratório de IA e engenharia de software da universidade. Aprendo melhor testando e colocando a mão na massa.
 

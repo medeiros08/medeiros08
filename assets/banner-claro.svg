@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Arthur Medeiros: jogos e IA para a escola">
   <rect width="1200" height="360" rx="18" fill="#f3ead8"/>
   <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2.4" fill="#4a5878">
-    <text x="64" y="84">CIÊNCIA DA COMPUTAÇÃO · UNIPAMPA · ALEGRETE/RS</text>
+    <text x="64" y="84">ENGENHARIA DE SOFTWARE · UNIPAMPA · ALEGRETE/RS</text>
   </g>
   <text x="60" y="176" font-family="Archivo, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-3.5" fill="#13234a">Arthur Medeiros</text>
   <text x="64" y="230" font-family="Archivo, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="27" fill="#13234a">IA que se explica, na pesquisa e na escola:</text>
